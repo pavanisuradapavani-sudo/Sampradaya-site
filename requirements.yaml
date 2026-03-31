@@ -1,0 +1,9 @@
+packages:
+  "framer-motion": "For page transitions, scroll animations, and premium micro-interactions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes without style conflicts"
+
+notes:
+  - This is a static frontend-only website with no backend API calls.
+  - All data is hardcoded as per instructions.
+  - Using Unsplash images as requested for realistic food imagery.
